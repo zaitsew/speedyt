@@ -126,4 +126,19 @@ A hare in a queue is a tortoise.
 
 </details>
 
+<details>
+<summary>❄</summary>
+
+```text
+24 Dec, 18:07 · link: chimney, half duplex
+  download    1 present/s
+  upload      1 biscuit/s
+  ping        9 ms idle, 4,100 ms with the fire lit
+  bufferbloat grade D
+```
+
+Tip: put the fire out before the download.
+
+</details>
+
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
