@@ -126,18 +126,15 @@ A hare in a queue is a tortoise.
 
 </details>
 
-<details>
-<summary>❄</summary>
 
-```text
-24 Dec, 18:07 · link: chimney, half duplex
+<details><summary>❄</summary>
+
+<img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 18:07 · link: chimney, half duplex
   download    1 present/s
   upload      1 biscuit/s
   ping        9 ms idle, 4,100 ms with the fire lit
   bufferbloat grade D
-```
-
-Tip: put the fire out before the download.
+Tip: put the fire out before the download.">
 
 </details>
 
