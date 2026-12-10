@@ -106,6 +106,10 @@ MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 18:07 · link: chimney, half duplex
   download    1 present/s
   upload      1 biscuit/s
