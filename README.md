@@ -116,3 +116,12 @@ MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
   ping        9 ms idle, 4,100 ms with the fire lit
   bufferbloat grade D
 Tip: put the fire out before the download.">
+
+---
+
+<p align="center">
+  <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zaitsew">github.com/zaitsew</a> · <a href="https://zaitsew.com">zaitsew.com</a> · <a href="https://fafutur.com">fafutur.com</a>
+</p>
