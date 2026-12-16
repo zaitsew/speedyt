@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speedyt</string>
+    <string name="tagline">Δοκιμή ταχύτητας διαδικτύου χωρίς διαφημίσεις</string>
+    <string name="privacy_note">Χωρίς διαφημίσεις. Χωρίς παρακολούθηση. Από αυτή την τηλεόραση αποστέλλεται μόνο η κίνηση της δοκιμής.</string>
+
+    <string name="start_test">Έναρξη δοκιμής</string>
+    <string name="history">Ιστορικό</string>
+    <string name="run_again">Νέα δοκιμή</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="connected_via">Συνδέθηκε μέσω %1$s</string>
+
+    <string name="unit_mbps">Mbps</string>
+    <string name="unit_ms">ms</string>
+
+    <string name="phase_latency">Μετράται η καθυστέρηση</string>
+    <string name="phase_download">Έλεγχος λήψης</string>
+    <string name="phase_upload">Έλεγχος αποστολής</string>
+    <string name="server_label">Διακομιστής: %1$s</string>
+
+    <string name="results_title">Αποτελέσματα</string>
+    <string name="download">Λήψη</string>
+    <string name="upload">Αποστολή</string>
+    <string name="ping">Ping</string>
+    <string name="jitter">Αστάθεια</string>
+    <string name="ping_loaded_download">Ping κατά τη λήψη</string>
+    <string name="ping_loaded_upload">Ping κατά την αποστολή</string>
+    <string name="bufferbloat">Bufferbloat</string>
+    <string name="bufferbloat_a">Εξαιρετικό: η καθυστέρηση παραμένει χαμηλή υπό φορτίο</string>
+    <string name="bufferbloat_b">Καλό: μικρή καθυστέρηση υπό φορτίο</string>
+    <string name="bufferbloat_c">Μέτριο: αισθητή καθυστέρηση υπό φορτίο</string>
+    <string name="bufferbloat_d">Κακό: μεγάλη καθυστέρηση υπό φορτίο</string>
+
+    <string name="handles_title">Τι μπορεί να υποστηρίξει αυτή η σύνδεση</string>
+    <string name="handles_4k">Ροές 4K ταυτόχρονα</string>
+    <string name="handles_1080p">Ροές 1080p ταυτόχρονα</string>
+    <string name="handles_calls">Βιντεοκλήσεις HD</string>
+    <string name="handles_gaming">Online παιχνίδια</string>
+    <string name="gaming_good">Καλό</string>
+    <string name="gaming_poor">Δεν είναι ιδανικό</string>
+
+    <string name="connection_title">Σύνδεση</string>
+    <string name="connection_type">Τύπος</string>
+    <string name="connection_band">Ζώνη</string>
+    <string name="connection_signal">Σήμα</string>
+    <string name="connection_link">Ταχύτητα σύνδεσης</string>
+    <string name="connection_ethernet">Ethernet</string>
+    <string name="connection_wifi">Wi-Fi</string>
+    <string name="connection_other">Άλλο δίκτυο</string>
+    <string name="connection_none">Μη συνδεδεμένο</string>
+    <string name="band_2_4">2,4 GHz</string>
+    <string name="band_5">5 GHz</string>
+    <string name="band_6">6 GHz</string>
+    <string name="signal_excellent">Εξαιρετικό</string>
+    <string name="signal_good">Καλό</string>
+    <string name="signal_fair">Μέτριο</string>
+    <string name="signal_weak">Αδύναμο</string>
+    <string name="signal_value">%1$d dBm · %2$s</string>
+    <string name="link_value">%1$d Mbps</string>
+    <string name="link_pair">↓ %1$d · ↑ %2$d Mbps</string>
+    <string name="unknown_value">Άγνωστο</string>
+
+    <string name="tips_title">Συμβουλές</string>
+    <string name="tip_5ghz">Χρησιμοποιείτε δίκτυο Wi-Fi 2,4 GHz. Συνδέστε την τηλεόραση στο δίκτυο 5 GHz για μεγαλύτερη και σταθερότερη ταχύτητα.</string>
+    <string name="tip_weak_signal">Το σήμα Wi-Fi είναι αδύναμο (%1$d dBm). Μετακινήστε τον δρομολογητή ή την τηλεόραση πιο κοντά ή χρησιμοποιήστε καλώδιο Ethernet.</string>
+    <string name="tip_ethernet_100">Πολλές τηλεοράσεις διαθέτουν θύρα Ethernet 100 Mbps. Το όριο μπορεί να είναι της τηλεόρασης και όχι της γραμμής σας.</string>
+    <string name="tip_wifi_link">Η σύνδεση Wi-Fi (%1$d Mbps) είναι το σημείο συμφόρησης: είναι μικρότερη από το διπλάσιο της μετρημένης ταχύτητας λήψης.</string>
+
+    <string name="history_title">Ιστορικό</string>
+    <string name="history_empty">Δεν υπάρχουν δοκιμές ακόμη. Εκτελέστε μία και θα εμφανιστεί εδώ.</string>
+    <string name="history_col_date">Ημερομηνία</string>
+    <string name="history_col_download">Λήψη</string>
+    <string name="history_col_upload">Αποστολή</string>
+    <string name="history_col_ping">Ping</string>
+    <string name="history_col_connection">Σύνδεση</string>
+
+    <string name="error_no_network">Δεν υπάρχει σύνδεση στο διαδίκτυο. Ελέγξτε το δίκτυο και δοκιμάστε ξανά.</string>
+    <string name="error_timeout">Η δοκιμή έληξε λόγω χρονικού ορίου. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
+    <string name="error_rate_limited">Ο διακομιστής δοκιμών περιορίζει το μέγεθος δοκιμής αυτής της σύνδεσης. Περιμένετε λίγο και δοκιμάστε ξανά.</string>
+    <string name="error_failed">Η δοκιμή δεν ολοκληρώθηκε. Δοκιμάστε ξανά.</string>
+</resources>
