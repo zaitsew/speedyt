@@ -104,8 +104,6 @@ Keys are never committed.
 
 MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
 
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
-
 ---
 
 ## Easter egg
