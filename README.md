@@ -104,9 +104,8 @@ Keys are never committed.
 
 MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
 
----
-
-## Easter egg
+<details>
+<summary>🎄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 18:07 · link: chimney, half duplex
   download    1 present/s
@@ -114,6 +113,8 @@ MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
   ping        9 ms idle, 4,100 ms with the fire lit
   bufferbloat grade D
 Tip: put the fire out before the download.">
+
+</details>
 
 ---
 
