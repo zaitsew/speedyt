@@ -100,6 +100,10 @@ Keys are never committed.
 | [docs/PLAY-STORE.md](docs/PLAY-STORE.md) | Play Console answers and release order |
 | [docs/index.md](docs/index.md) | Landing page text |
 
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
