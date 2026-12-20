@@ -1,5 +1,5 @@
 <!-- Pictures: docs/readme/spec.json, drawn by readme-kit. Do not edit the SVGs by hand. -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Speedyt: ad-free speed test for your TV. Beta, Android TV, open source, no account." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Speedyt: ad-free speed test for your TV. Live, Android TV, open source, no account." width="100%"></picture>
 
 **Press one button and see what your TV's connection really delivers, in plain words.**
 Speedyt runs on Android TV and Google TV, measures from the TV itself and says how many 4K streams, HD calls and games the line can carry.
