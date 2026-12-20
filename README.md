@@ -113,7 +113,7 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 MIT, copyright 2026. Holder named in [LICENSE](LICENSE).
 
 <details>
-<summary>🎄 <b>18:07. Why is the chimney so slow tonight?</b></summary>
+<summary>🎄 <b>Happy Christmas</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 18:07 · link: chimney, half duplex
   download    1 present/s
