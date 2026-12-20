@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="Speedyt. Ad-free speed test for your TV. Download, upload and latency, then what your line can handle. Beta, App, Android TV, Open source, No account.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="Speedyt. Ad-free speed test for your TV. Download, upload and latency, then what your line can handle. Live, App, Android TV, Open source, No account.">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ECEDF2}.m{fill:#A2A7B5}.cap{font-size:11px;letter-spacing:.06em}.b{font-weight:600}</style>
 <rect x="0.5" y="0.5" width="879" height="249" rx="12" fill="#171A21" stroke="#2B2F3A"/>
 <clipPath id="card"><rect x="0.5" y="0.5" width="879" height="249" rx="12"/></clipPath>
@@ -15,9 +15,9 @@
 <text class="b" x="136" y="86" font-size="40">Speedyt</text>
 <text x="136" y="122" font-size="19">Ad-free speed test for your TV.</text>
 <text class="m" x="136" y="150" font-size="14">Download, upload and latency, then what your line can handle.</text>
-<rect x="136.0" y="172" width="70.8" height="28" rx="14" fill="#F2B04B" fill-opacity=".16"/>
-<circle cx="151.0" cy="186" r="4" fill="#F2B04B"/>
-<text class="b" x="164.0" y="191" font-size="13" style="fill:#F2B04B">Beta</text>
+<rect x="136.0" y="172" width="70.8" height="28" rx="14" fill="#4CC98A" fill-opacity=".16"/>
+<circle cx="151.0" cy="186" r="4" fill="#4CC98A"/>
+<text class="b" x="164.0" y="191" font-size="13" style="fill:#4CC98A">Live</text>
 <rect x="214.8" y="172" width="52.6" height="28" rx="14" fill="#1D2029" stroke="#2B2F3A"/>
 <text class="m b" x="228.8" y="191" font-size="13">App</text>
 <rect x="275.4" y="172" width="98.8" height="28" rx="14" fill="#1D2029" stroke="#2B2F3A"/>
