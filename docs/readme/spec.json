@@ -4,7 +4,7 @@
   "summary": "Download, upload and latency, then what your line can handle.",
   "accent": "#2DD4BF",
   "accent_dark": "#2DD4BF",
-  "status": "beta",
+  "status": "live",
   "kind": "app",
   "platforms": ["Android TV"],
   "pills": ["Open source", "No account"],

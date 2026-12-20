@@ -143,3 +143,4 @@ Link row now shows receive and send rates. Retake the results screenshot in ever
 | date | version | state |
 |---|---|---|
 | 2026-11-01 | 0.1.1 (2) | first production release, sent for review, full rollout |
+| 2026-12-20 | 0.1.1 | the listing is public on Google Play (checked on the public listing) |

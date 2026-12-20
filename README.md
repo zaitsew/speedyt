@@ -3,7 +3,7 @@
 
 **Press one button and see what your TV's connection really delivers, in plain words.**
 Speedyt runs on Android TV and Google TV, measures from the TV itself and says how many 4K streams, HD calls and games the line can carry.
-It is in beta, MIT-licensed, in English, Spanish and Russian.
+It is on Google Play, MIT-licensed, in English, Spanish and Russian.
 
 [Privacy](docs/privacy.md) · [Play Store notes](docs/PLAY-STORE.md) · [Landing page source](docs/index.md)
 
@@ -26,6 +26,10 @@ It is in beta, MIT-licensed, in English, Spanish and Russian.
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/steps-dark.svg"><img src="docs/readme/steps-light.svg" alt="Five steps: measure latency, download, upload, latency under load, verdict" width="100%"></picture>
 
 ## Quick start
+
+Install it from Google Play: <https://play.google.com/store/apps/details?id=com.fabriquefutur.speedyt>
+
+Or build it from source and install it with `adb`:
 
 ```sh
 git clone https://github.com/zaitsew/speedyt && cd speedyt
